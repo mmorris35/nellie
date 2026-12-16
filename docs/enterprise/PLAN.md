@@ -1,7 +1,9 @@
 # Nellie Enterprise: design
 
 Planning document, 2026-12-16. Baseline: mmorris35/Nellie main @ 5ef45cf (see CURRENT.md).
-Tenant: <tenant>.onmicrosoft.com. Everything below is a plan; no code was written.
+Works on any Microsoft Entra tenant: each organisation deploys its own copy into its own tenant and Azure subscription; the tenant id,
+app registration ids and policy rows are configuration, never code. `<org>` and `<tenant>.onmicrosoft.com` below are placeholders.
+Everything below is a plan; no code was written.
 "Verified" means I read the Microsoft Learn page on 2026-12-16 and the URL is given. "Not verified" means I could not fetch the
 page and the claim should be checked before anyone relies on it.
 
@@ -258,6 +260,6 @@ Details for A:
 | **Outlook add-in, Planner** | later | low leverage versus Teams + CLI |
 | **Loop** | not planned | no public write API found |
 | **Customer (B2B guest) access** | later, policy off by default | an earlier project chose guests in the organisation's own tenant; the same pattern would apply, but there is no customer use case for Nellie yet |
-| **Multi-tenant SaaS** (other companies) | not in this plan | this plan is single-tenant for <org>; scopes are tenant-local by design (Agent IDs are too). A SaaS version is a different hosting and billing design, not a data-model change, because `scope.org` already keys on tenant id |
+| **Shared multi-tenant SaaS** (one hosted instance serving many companies) | not in this plan | any tenant can run its own deployment (single-tenant per deployment); scopes are tenant-local by design (Agent IDs are too). A SaaS version is a different hosting and billing design, not a data-model change, because `scope.org` already keys on tenant id |
 | **Key rotation runbook, restore rehearsal, DR test** | v1 gates | ops, not features; each is a done-when in PHASES.md |
 | **Fix the open findings in CURRENT.md §7** (CORS any, UI without auth, non-constant-time key compare, hook client sends no auth) | v1 (they disappear with Entra, but the CORS and UI-bypass paths must be removed, not left behind) | |
