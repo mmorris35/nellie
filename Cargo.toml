@@ -3,9 +3,9 @@ name = "nellie"
 version = "0.5.3"
 edition = "2021"
 rust-version = "1.75"
-authors = ["Sequel Data <dev@sequeldata.com>"]
+authors = ["Mike Morris"]
 description = "Production-grade semantic code memory system"
-license = "MIT"
+license = "Apache-2.0"
 repository = "https://github.com/mmorris35/nellie"
 keywords = ["semantic-search", "code-search", "mcp", "embeddings"]
 categories = ["development-tools", "database"]
@@ -47,7 +47,7 @@ walkdir = "=2.5.0"
 
 # Serialization
 serde = { version = "=1.0.228", features = ["derive"] }
-serde_json = "=1.0.149"
+serde_json = "=1.0.157"
 
 # CLI
 clap = { version = "=4.6.0", features = ["derive", "env"] }
