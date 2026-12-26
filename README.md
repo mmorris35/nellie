@@ -8,7 +8,7 @@ Nellie sits between the developer and the model: on every prompt, its hooks retr
 Semantic + structural + hybrid search, self-improving knowledge graph, automatic Claude Code integration via Deep Hooks, and a web dashboard — all in one local Rust server.
 
 [![CI](https://github.com/mmorris35/nellie/actions/workflows/ci.yml/badge.svg)](https://github.com/mmorris35/nellie/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ## What's new in 0.5.3: full-length embeddings
 
@@ -806,7 +806,7 @@ This gives the new instance foundational self-knowledge so agents using it under
 
 ## License
 
-MIT License — see [LICENSE](LICENSE)
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Links
 
